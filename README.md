@@ -70,6 +70,18 @@ It writes:
 - https://donkey-products.com/en/collections/manekineko?page=2
 - https://donkey-products.com/en/collections/manekineko?page=3
 
+## Deployment
+
+This project is configured for GitHub Pages at:
+
+```txt
+https://nerdynischal.github.io/my-maneki-neko-collection/
+```
+
+The Vite `base` path is set to `/my-maneki-neko-collection/`, and `.github/workflows/deploy.yml` builds the app and deploys the `dist` folder to GitHub Pages.
+
+In the GitHub repository settings, set Pages to deploy from **GitHub Actions**.
+
 ## Notes
 
 Ownership is personal to the current browser and device. It is stored under the `maneki-neko-owned-products` localStorage key and is not synced to a backend.
