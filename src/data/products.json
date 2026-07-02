@@ -1,0 +1,838 @@
+{
+  "source": "https://donkey-products.com/en/collections/manekineko/products.json?limit=250",
+  "generatedAt": "2026-07-01T20:49:31.196Z",
+  "totalSourceProducts": 86,
+  "includedCount": 40,
+  "excludedCount": 46,
+  "products": [
+    {
+      "id": 10608143827208,
+      "title": "Lucky Cat Shiny Silver „Nova\"",
+      "handle": "lucky-cat-shiny-silver-nova",
+      "productType": "Winkekatze | MYNEKO",
+      "sku": "360061",
+      "description": "The Lucky Cat Shiny Silver is all about looking forward. Relaunched as part of our Cosmic Edition, she arrives in brand-new storytelling packaging – like a tiny piece of galaxy finding its place on your shelf.\nIn our Lucky Cat universe, every colour has its own meaning. In the very first Cosmic Edition, each cat represented a planet in our solar system. Now, they stand for emotions, desires and attitudes.\nNova, the Shiny Silver cat, embodies anticipation – that tingling feeling before something big happens, the moment right before a new chapter begins.\n\nAnd yes, you read that right: Nova. From now on, our waving cats have names – turning them from pure design objects into real characters. Nova is one of the first to step into the MYNEKO universe with her own personality. On the packaging, she tells you herself what she’s waving for:\n\n✨ I’m Nova. I sparkle in your future.\n\nHey, I’m Nova. I wear the gleaming silver of distant galaxies — cool, radiant, boundless. Silver stands for curiosity, for new beginnings, for that very first step into the unknown.\nI believe in the tingling before big moments, in the magic of first encounters, in the heartbeat before an adventure. I wave for visions, wishes and the joy of everything that’s yet to come.\n\nOn your desk as a daily reminder of your dreams, in your hallway as a symbol of new paths, or as a gift for a fresh start – new job, new city, new chapter:\nNova brings the feeling of “something exciting is coming” into your home.\n\nAnd the best part: the Lucky Cat Shiny Silver is now available both in the classic size and as a Mini – perfect for collecting, pairing with other colours or gifting as a small, sparkling surprise.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/stillluckycatshinysilverwarmwhite150jpg-11303.jpg?v=1763839389",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Shiny Silver „Nova\""
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-silver-nova"
+    },
+    {
+      "id": 4464792961086,
+      "title": "Lucky Cat Grey",
+      "handle": "winkekatze-grau",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330436",
+      "description": "This charming Lucky Cat Grey not only brings luck, but also a touch of tradition to your home. With its elegant grey design and the charming movement of the raised arm, this grey lucky cat is a real eye-catcher.Ideal for your home, office or as a gift - As a traditional lucky charm, the Maneki Neko is placed near the front door, but whether it stands on a shelf or on the desk, the cat will feel at home anywhere in its new home. Get your lucky cat in grey and let it wave for you! The grey colour stands for stability. An elegant, matt grey that sometimes appears a little lighter, sometimes a little darker in different lighting conditions. This wink cat remains simple and unobtrusive, but the nuances can vary slightly depending on the incidence of light - a subtle change that gives the colour even more depth.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330436still1luckycatclassicgreyww72jpg-11815.jpg?v=1773930311",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Grey"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Grey-Stability.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Grey"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-grau"
+    },
+    {
+      "id": 4464830644286,
+      "title": "Lucky Cat White",
+      "handle": "winkekatze-weiss",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330462",
+      "description": "Lucky Cat White - happiness and peace for your home\n\nThe Lucky Cat White is a traditional symbol of good luck. Originally from Japan, the ‘Maneki Neko’ (meaning ‘waving cat’) is a popular lucky charm that is supposed to bring positive energy into your home or business.\n\nThe white lucky cat symbolises peace and harmony. With its raised paw, it waves towards good fortune and is said to attract prosperity and good business. Whether you use it as a decoration, talisman or gift - this elegant waving cat is a stylish symbol of positive change. A radiant white that remains pure and clear in any light. Although the colour itself does not change, slight reflections can occur in direct sunlight, giving the cat a soft sheen - very subtle, yet striking in its simplicity.\n\nSpecial features of the Lucky Cat White:\nTraditional lucky charm from Japan\nWhite colour symbolises peace and purity\nIdeal for home, office or business\nPerfect gift for happiness and harmony\n\nGet the Lucky Cat White now and invite luck into your life!",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330462still1luckycatclassicwhiteww72jpg-11831.jpg?v=1773930561",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat White"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-White-Peace.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat White"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-weiss"
+    },
+    {
+      "id": 8242097520904,
+      "title": "Lucky Cat Ocher",
+      "handle": "winkekatze-ocker",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330549",
+      "description": "Lucky Cat Ocher - a symbol of loyalty and luck\n\nThe ochre-coloured Lucky Cat is a traditional lucky charm from Japan. The famous Maneki Neko has been treasured for centuries as it attracts prosperity, success and positive energy with its raised paw.\n\nThe colour ochre stands for loyalty - a sign of faithfulness and reliability. Whether as a talisman for your home, as a lucky charm for your office or as a special gift for a valued person: This waving cat embodies the values of trust and lasting loyalty. A soft beige with a hint of yellow that has a calm, warm radiance. In direct sunlight, the colour becomes slightly paler and more discreet, but always retains its subtle elegance. An unobtrusive colour that has a pleasant and calming effect in any light.\n\nSpecial features of the Lucky Cat Ocher:\nTraditional Japanese lucky charm\nOchre symbolises loyalty and faithfulness\nPerfect for the home or office\nWonderful gift with deep meaning\n\nSet a sign of luck and constancy - with your Lucky Cat Ocher!\n\n>Material: plastic",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330549still1luckycatclassicocherhintergrundocher150jpg-11863.jpg?v=1773930770",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Ocher"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Ocher-Loyality.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Ocher"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-ocker"
+    },
+    {
+      "id": 8242089328904,
+      "title": "Lucky Cat Light Green",
+      "handle": "winkekatze-hellgruen",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330548",
+      "description": "Lucky Cat Light Green - a talisman for relaxation and well-being\n\nThe waving cat, known as Maneki Neko, has a long tradition and is regarded as a symbol of luck and success. It has been valued as a lucky charm in Japan for centuries, attracting positive energy with its beckoning paw.\n\nIn light green, the waving cat symbolises relaxation. It conveys calm and serenity and creates a harmonious atmosphere. Whether in the living room, office or as a gift for a special person - this Lucky cat brings a gentle, calming presence to its new place. A soft, pastel green - like the first hint of spring. It changes its intensity depending on the light, sometimes soft and subtle, sometimes more vibrant, as if nature itself is awakening in it. A colour that plays with the light!\n\nSpecial features of the Lucky Cat Light Green:\nTraditional symbol of happiness and prosperity\nLight green symbolises relaxation and inner peace\nIdeal for the home, office or as a gift\n\nThe Lucky Cat Light Green brings calm to everyday life - a lucky charm for relaxed moments.\n.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330433moodluckycatclassicgreenwarmwhite300jpg-11859.jpg?v=1773930790",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Light Green"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Light-Green-Relaxation.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Light Green"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-hellgruen"
+    },
+    {
+      "id": 11787202822408,
+      "title": "Lucky Cat Mint Mini “Mei”",
+      "handle": "winkekatze-mini-mint-mei",
+      "productType": "Winkekatze",
+      "sku": "330641",
+      "description": "The Lucky Cat Mint Mini “Mei” feels like a small, quiet check-in with yourself. Mint is her colour – fresh, light, clear – like taking a deep breath after a long day.\n\nAt 10 cm tall, Mei fits into all the little places where you want more balance: on your bedside table, next to your water bottle, beside your journal, on your desk or on a shelf with your favourite self-care books. She’s a reminder that health isn’t always loud – not just workouts, goals and to-do lists – but something that grows quietly when you treat yourself kindly.\n\nMei introduces herself like this:\n\n🌿 I am Mei. I believe in balance.\nHello, my name is Mei and I stand for health.\nMint is my color – fresh, light, clear. It reminds you that well-being is not loud, but grows silently when you take good care of yourself.\nI believe in breaks, in caring and in saying no to too much every day.\nI encourage mindfulness, balance and everything that is good for you.\nAnd I'm there – whenever you want to get back to yourself.\n\nYou can use Mini Mei as a tiny daily ritual: look at her, breathe, put your phone away, drink some water, say “no” to one thing too many. Or you can gift her to someone who always looks after everyone else – as a quiet reminder to care for themselves too.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330641-still-1-lucky-cat-mini-mint-ww-72jpg-11766.jpg?v=1776262353",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Mint Mini “Mei”"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/MYNEKO-Meaning-Mint-Mei.jpg?v=1776542416",
+          "width": 400,
+          "height": 400,
+          "alt": "Lucky Cat Mint Mini “Mei”"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-mini-mint-mei"
+    },
+    {
+      "id": 4733170516030,
+      "title": "Lucky Cat Mint Green",
+      "handle": "winkekatze-mint-gesundheit",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330469",
+      "description": "Lucky Cat Mint Green - a symbol of health and well-beingThe lucky cat, also known as Maneki Neko, has its origins in Japan and has been revered as a lucky charm for centuries. With its beckoning paw, it attracts positive energy, while at the same time bringing good luck and good fortune to its owners.The Lucky Cat Mint Green symbolises health. Its soft, calming colour is associated with vitality and relaxation and promotes a healthy environment. Whether as a decorative element in the living room or as a talisman in the office - this waving cat creates a harmonious ambience. A soft, pastel green with a hint of blue that is almost as fresh as a breeze. This cat stands out despite its soft tones - striking, yet calming. It becomes slightly lighter in direct sunlight, but remains true to its unique, fresh charm.Special features of the Lucky Cat Mint Green:\nTraditional lucky charm from Japan\nMint green symbolises health\nIdeal for the home, office or as a gift\n\nBring a touch of well-being into your life with the health waving cat.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330469luckycatmintclassicwarmwhiteschattenijpg-11843.jpg?v=1773930512",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Mint Green"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Mint-Health.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Mint Green"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-mint-gesundheit"
+    },
+    {
+      "id": 8501275853064,
+      "title": "Lucky Cat Vivid Green",
+      "handle": "winkekatze-vivid-green",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330623",
+      "description": "Lucky Cat Vivid Green - a symbol of intensity and luck\n\nThis Lucky Cat Vivid Greenis a powerful talisman that has been worshipped as Maneki Neko for centuries to promote good luck, prosperity and positive change. With its characteristic beckoning paw, it not only attracts good energy, but also embodies the strength needed to seize new opportunities in life.\n\nThe bright green colour of this waving cat stands for intensity. It symbolises liveliness and energy, attracts attention and brings a dynamic atmosphere to any room. The Lucky Cat Vivid Green is therefore not just a decorative element, but also a powerful talisman for anyone who wants to invite fresh impetus and strength into their life. A bright, vibrant green - exactly what you imagine when you think of the colour green. Neither too light nor too dark, but just right. It lightens slightly in direct sunlight, but retains its strong, vibrant radiance and depth. A green classic that always looks fresh and powerful. A bright, vibrant green - exactly what you imagine when you think of the colour green. Neither too light nor too dark, but just right. It lightens slightly in direct sunlight, but retains its strong, vibrant radiance and depth. A green classic that always looks fresh and powerful.\n\nSpecial features of the green waving cat:\nTraditional Japanese lucky charm\nBright green stands for intensity\nPerfect for home and office decoration\nCreates a lively and positive aura\n\nGet the green waving cat and bring energy and luck into your life!",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330623still1luckycatclassicvividgreenwarmwhite150jpg-11871.jpg?v=1773930863",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Vivid Green"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Vivid-Green-Intensity.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Vivid Green"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-vivid-green"
+    },
+    {
+      "id": 9495084237064,
+      "title": "Lucky Cat Cosmic Edition Uranus Shiny Teal",
+      "handle": "lucky-cat-cosmic-edition-uranus-shiny-teal",
+      "productType": "Lucky Cat",
+      "sku": "360015",
+      "description": "The vast expanse of the universe has always held a tremendous fascination for humanity, and the mysterious dynamics of the cosmos continue to elude our understanding. But regardless of whether you believe in galactic forces or not, one thing is certain: everyone could use an extra dose of luck in their lives!And that's exactly what the Cosmic Cats are for! Each cat in the special edition represents a different planet in our solar system and beckons good fortune your way with their tireless waving. Now, the planet Uranus has joined the party, embodied by a waving cat in a shiny teal hue.\nBut it's not just the cat itself that's a collector's item! The packaging itself is a work of art, serving as a stylish pedestal to showcase your lucky cat on the shelf and draw attention to it. Be sure to check out the other colors of the Cosmic Cats – who knows, maybe one day your home will be adorned with the entire solar system. An intense green with a hint of blue that looks vibrant and fascinating on its shiny, reflective surface. In direct sunlight, the colour lightens slightly, but remains deep and strong. This waving cat impresses with a strong, ever-changing radiance that changes depending on the light and surroundings.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360015stillluckycatcosmiceditionshinyteal72png.png?v=1727341732",
+        "width": 2049,
+        "height": 2048,
+        "alt": "Lucky Cat Cosmic Edition Uranus Shiny Teal"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Teal-Uranus.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Cosmic Edition Uranus Shiny Teal"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/lucky-cat-cosmic-edition-uranus-shiny-teal"
+    },
+    {
+      "id": 4464920789054,
+      "title": "Lucky Cat Green",
+      "handle": "winkekatze-gruen",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330433",
+      "description": "Lucky Cat Green - a symbol of family and happiness\n\nThe Lucky Cat Green, also known as Maneki Neko green, is a traditional lucky charm from Japan that has been treasured for centuries. With its waving paw, the Maneki Neko attracts positive energy and is said to bring good luck to its owner. The green waving cat has a special meaning - it symbolises family. Its soft, calming colour symbolises the connection and harmony within the family.\n\nWhether as a decoration in your living room, on your desk or as a gift for a family member - the green Maneki Neko creates an atmosphere of peace and security. A deep, dark green that remains strong and expressive in any lighting. In direct sunlight, it lightens only slightly, developing a subtle sheen that makes the colour even more vibrant. An elegant, powerful colour that retains its calm depth in the light.\n\nSpecial features of the Lucky Cat Green:\nTraditional Japanese lucky charm\nGreen colour symbolises family\nIdeal for the home or as a gift for the family\n\nBring luck and strength to your family with Lucky Cat Green.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330433still1luckycatclassicgreenww72jpg-11807.jpg?v=1773930262",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Green"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Green-Family.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Green"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-gruen"
+    },
+    {
+      "id": 6669605371966,
+      "title": "Lucky Cat Glossy Yellow",
+      "handle": "lucky-cat-glossy-yellow",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330479",
+      "description": "We proudly present: Our Maneki Neko Miami Nights Glossy Yellow. In keeping with the theme, it stands for FREEDOM. Because in Studio 54 everyone was welcome and everything was allowed. Let's break down social norms and constraints and not let origin, gender or sexual orientation play a role. Party the night away and feel beamed back to a balmy, loud summer night at Studio 54. Matching: our waving cat in glossy pink (Diversity).",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330479luckycatwarmwhiteschattenijpg-11945.jpg?v=1773934933",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Glossy Yellow"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-glossy-yellow"
+    },
+    {
+      "id": 4464920756286,
+      "title": "Lucky Cat Yellow",
+      "handle": "winkekatze-gelb",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330431",
+      "description": "Lucky Cat Yellow - a symbol of prosperity and luckThe Lucky Cat Yellow is a traditional lucky charm from Japan that has been treasured for centuries thanks to its long history and significance. The Maneki Neko, the famous waving cat, is said to attract good luck with its raised paw and bring prosperity to its owners.The yellow colour of this waving cat stands for prosperity. The yellow waving cat is a powerful talisman that creates a positive atmosphere in your home or business.Special features of the yellow waving cat:\n\nTraditional Japanese lucky charm\nYellow colour stands for prosperity and success\nIdeal for the home, office or as a gift\n\nGet the yellow waving cat and invite prosperity into your life. A delicate, friendly yellow colour that is reminiscent of warm rays of sunshine. But as soon as the light fades, it shows its radiant side and shines more intensely - almost as if the cat is harbouring the light within itself. A play of colours full of positive energy! A delicate, friendly yellow colour that is reminiscent of warm rays of sunshine. But as soon as the light fades, it shows its radiant side and shines more intensely - almost as if the cat is harbouring the light within itself. A play of colours full of positive energy!",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330431still1luckycatclassicyellowww72jpg-11799.jpg?v=1773928916",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Yellow"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Yellow-Prosperity.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Yellow"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-gelb"
+    },
+    {
+      "id": 11549593239816,
+      "title": "Lucky Cat Mini Shiny Gold „Mahetia“",
+      "handle": "lucky-cat-shiny-gold-mini-mahetia",
+      "productType": "Winkekatze",
+      "sku": "340010",
+      "description": "The Lucky Cat Shiny Gold Mini “Mahetia” is your small guardian of fair choices. She wears the warm gold of the sun and ancient temples – but in a mini size that fits anywhere: on your desk, in your hallway, next to your favourite book or on your nightstand.\nWith her new packaging, the Egypt-inspired look really comes to life: golden details, a sense of history and a short story that explains what Mahetia stands for – justice, clarity and balance. She’s more than a décor piece; she becomes a little reminder to pause, reflect and choose what feels right.\n\nOn the packaging, Mahetia introduces herself:\n\n✨ I am Mahetia. I see what is right.\n\nHi, I am Mahetia. My name sounds like an echo from the halls of the pharaohs. I wear the gold of the sun, the gods and ancient wisdom. I believe in balance, in fairness, in what is right. I wave for justice, clarity and the strength to always go your own way.\nI stand by you when you make decisions that unite the heart and the mind.\n\nMini Mahetia is a beautiful gift before a new job, a move, graduation – or whenever someone is standing at a crossroads. You can display her on her own or pair her with the Classic Mahetia and Shiny Black Basira from the Egypt Edition to create a small, symbolic set that feels both elegant and powerful.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/340010-dp-myneko-se-lucky-cat-mini-shiny-gold-still-ww-72jpg-11634.jpg?v=1775555317",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Mini Shiny Gold „Mahetia“"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-gold-mini-mahetia"
+    },
+    {
+      "id": 4464924819518,
+      "title": "Lucky Cat Glossy Gold",
+      "handle": "lucky-cat-special-winkekatze-goldca-15-x-10-5cm-kunststoff-ohne-batterie",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330463",
+      "description": "Special Edition - Egypt\nEgyptian cat goddess in exclusive packaging.\nLucky cat in shiny gold the guardian of good and helps you to make the right decision. A gleaming gold that sometimes has a classic glow, sometimes a soft, yellowish shimmer, depending on the light. This waving cat always shows its best side - but sometimes with a slightly different lustre. A real eye-catcher that never looks the same!\nThe color gold stands for justice.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330463still1luckycatclassicegyptshinygoldww72jpg-11937.jpg?v=1773934875",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Glossy Gold"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Gold-Justice.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Glossy Gold"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/lucky-cat-special-winkekatze-goldca-15-x-10-5cm-kunststoff-ohne-batterie"
+    },
+    {
+      "id": 10595312894216,
+      "title": "Lucky Cat Deep Yellow",
+      "handle": "winkekatze-deep-yellow",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330552",
+      "description": "Shine from within – with our solid-colored Lucky Cat in Deep Yellow!\nHappiness is contagious – and our MYNEKO by DONKEY in Deep Yellow is living proof. This rich yellow radiates warm summer vibes, positivity, and those little sparks of joy we all need more of. It doesn’t scream for attention – it glows quietly, yet powerfully.\n\nThis solid-colored Lucky Cat is all about happiness. With every gentle wave, she sends you good vibes, lifts your spirits, and brightens your day. The perfect pick-me-up for your desk, shelf, or as a thoughtful gift for someone who appreciates the little things in life.\n\nDeep Yellow isn’t just yellow. It’s a soft but confident celebration of optimism – and a cheerful reminder not to take life too seriously. Let this cat remind you every day how good it feels to just be happy.\n\nProduct details:",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330552-still-1-lucky-cat-classic-deep-yellow-ww-72jpg-10960.jpg?v=1763222337",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Deep Yellow"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/winkekatze-deep-yellow"
+    },
+    {
+      "id": 8007368114440,
+      "title": "Lucky Cat Cosmic Edition Mars Shiny Copper",
+      "handle": "lucky-cat-cosmic-edition-mars-shiny-copper",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "360011",
+      "description": "By the way: The packaging of the Lucky Cat has a real collector's character and makes an excellent pedestal to put the cosmic cat in focus on the shelf. Who knows? Maybe one day all cosmic cats will adorn your shelf and complete the entire solar system.\nWhich planet is your lucky planet? If the planet Mars is still a little weird for you, you might like our blue planet Earth - just have a look at the color Shiny Copper!",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360011stillluckycatcosmiceditionshinycopperwarmwhite72jpg.jpg?v=1741091478",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Cosmic Edition Mars Shiny Copper"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Copper-Mars.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Cosmic Edition Mars Shiny Copper"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/lucky-cat-cosmic-edition-mars-shiny-copper"
+    },
+    {
+      "id": 8501275754760,
+      "title": "Lucky Cat Peach",
+      "handle": "winkekatze-peach",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330622",
+      "description": "Lucky Cat Peach - a symbol of hope\n\nThe Lucky Cat Peach is a traditional Maneki Neko, which is known in Japan as a lucky charm. With its waving paw, it attracts good things and is said to bring positive energy to its owners.\n\nThe peach colour of this waving cat stands for hope. It symbolises confidence in a better future and reminds us of the power of positive expectations. This Lucky Cat Peach is a beautiful symbol for all those who believe in new beginnings and the possibility of change. A soft, pastel orange - like the velvety skin of a ripe peach. Never garish, but always present, it adapts to the light: Sometimes subtle and restrained, sometimes with a touch more intensity. A colour that is subtle but never boring.\n\nSpecial features of the Peach waving cat:\nTraditional Maneki Neko\nPeach colour stands for hope\nFits well in any home, office or as a gift\n\nThe Lucky Cat Peach is a wonderful symbol of a positive attitude and belief in better times.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330622still1luckycatclassicpeachwarmwhite150jpg-11867.jpg?v=1773930898",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Peach"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Peach-Hope.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Peach"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-peach"
+    },
+    {
+      "id": 4464920920126,
+      "title": "Lucky Cat Pink",
+      "handle": "winkekatze-pink",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330434",
+      "description": "Lucky Cat Pink - a symbol of romance\n\nThe Lucky Cat Pink is a traditional Maneki Neko that attracts good fortune with its waving paw. Originally from Japan, the Maneki Neko has been valued for centuries as a symbol of prosperity and positive energy.\n\nThe pink colour of this Lucky Cat stands for romance. It symbolises love, affection and a warm, cordial atmosphere. This Maneki Neko Pink is a beautiful addition to any home and makes an excellent gift for special people. Not the bright pink you would expect - but a soft, elegant pink with a charming restraint. Depending on the light, it sometimes has a powdery nude nuance, sometimes a hint of vintage romance in old rose. A colour with character that is never overpowering, but always special.\n\nSpecial features of the Lucky Cat Pink:\nTraditional Maneki Neko\nPink colour stands for romance\nPerfect for the home, office or as a gift\n\nThe Lucky Cat Pink is a simple but charming representation of romance and positive vibes.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330434still1luckycatclassicpinkww72jpg-11811.jpg?v=1773930287",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Pink"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Pink-Romance.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Pink"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-pink"
+    },
+    {
+      "id": 10078694473992,
+      "title": "Winkekatze Hot Pink",
+      "handle": "winkekatze-hot-pink",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330550",
+      "description": "You're not here to conform - you're here to go your own way! Our Maneki Neko by DONKEY in hot pink is the perfect symbol of rebellion, self-determination and the courage to be different.\nThis Lucky Cat reminds you that you don't have to just accept everything. It encourages you to stand up for your own opinion, live your style and be yourself without compromise. A strong statement piece for your home or as a powerful gift for someone who has a mind of their own.\n\nOur waving cat in hot pink blends seamlessly into modern interiors while adding a touch of extravagance to your home. An eye-catcher on the sideboard, on the shelf or on the desk - it beckons to you and shows you that you can live by your own rules.A soft pink colour in normal light that suddenly shines in bright, vibrant pink in direct sunlight. Depending on the incidence of light, this waving cat shows its calmer side or becomes a real eye-catcher - lively and full of energy.\n\nBe inspired by the rebellious energy of this cat and make a statement of individuality - every day anew.\n\nProduct details:",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330550still1luckycatclassichotpinkww72jpg.jpg?v=1742542262",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Winkekatze Hot Pink"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Farbebedeutung-Hot-Pink.jpg?v=1742583784",
+          "width": 480,
+          "height": 401,
+          "alt": "Farbbedeutung Winkekatze Hot Pink"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-hot-pink"
+    },
+    {
+      "id": 10608127410440,
+      "title": "Lucky Cat Shiny Pink „Sorya“",
+      "handle": "lucky-cat-shiny-pink-sorya",
+      "productType": "Winkekatze | MYNEKO",
+      "sku": "360063",
+      "description": "The Lucky Cat Shiny Pink is back – as a shiny lucky charm for everyone who takes life easy (or would like to do so more often). In the newly released Cosmic Edition, it shines in fresh packaging that reveals its world and history.\nIn our Lucky Cat family, each colour has its own meaning.\n\nSorya stands for carefreeness and smiling in the midst of chaos.\n\nNo, you didn't misread that: Sorya! For the first time, our Lucky Cats have their own names – and Sorya is one of the first to evolve from a pure design object into a real character. She tells her story on the packaging:\n\nHello, I am Sorya. My name sounds like a comet's tail, light, playful, free. I wear the bright pink of the sunrise over foreign planets - warm, soft, full of life. Pink stands for light-heartedness, for lightness, for smiling in the middle of chaos.\n\nI believe in free spirit, in letting go, in adventure without a plan. I wave for joy, spontaneity and the courage to simply forget about gravity.\n\nWhether on your sideboard, on the shelf or as a special gift:\n\nSorya brings cosmic vibes to your interior — and perhaps a little more light-heartedness to your everyday life.\n\nAnd best of all: the Lucky Cat Shiny Pink is now available not only in the classic size, but finally also as a mini — perfect for collecting, giving away or combining.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/stillluckycatshinypinkwarmwhite150jpg-11328.jpg?v=1763837772",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Shiny Pink „Sorya“"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-pink-sorya"
+    },
+    {
+      "id": 10078694506760,
+      "title": "Winkekatze Berry Red",
+      "handle": "winkekatze-berry-red",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330551",
+      "description": "MissPompadour waving cat from DONKEY - The colour of love meets design & happiness\nWhen colour design meets tradition, something special is created! In collaboration with MissPompadour, we present the MissPompadour waving cat from DONKEY in Berry Red - inspired by the colour of the year: red with raspberry.\n\nBut this cat is more than just a design object: it stands for love. Love for yourself, for others and for life. It reminds you that true connection lies in the little moments - whether in friendship, family or romantic relationships.\n\nWhether as a stylish decoration or a meaningful gift - this waving cat brings colour, happiness and love into your home. It blends seamlessly into modern interiors and makes a bold statement.\n\nA rich, berry-red glow - full of energy and intensity. However, depending on the light, this feline reveals its changeable soul: in the shade, its red transforms into warm terracotta tones, sometimes even with a hint of dark chocolate. A colour as multi-layered as a good dessert!\n\nAvailable in two sizes - Classic and Mini - it's perfect for design lovers, colour enthusiasts and anyone who decorates with love.\n\nGet the MissPompadour waving cat from DONKEY in Berry Red now and bring colour, happiness and love into your life!",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330551still1luckycatclassicberryredww72jpg.jpg?v=1742542272",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Winkekatze Berry Red"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Farbbedeutung-Berry-Red.jpg?v=1742583784",
+          "width": 480,
+          "height": 401,
+          "alt": "Farbbedeutung Winkekatze Berry Red"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-berry-red"
+    },
+    {
+      "id": 4801970733118,
+      "title": "Lucky Cat Red",
+      "handle": "winkekatze-rot",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330470",
+      "description": "Lucky Cat Red - a symbol of courage and strength\n\nThe Lucky Cat Red is a classic Maneki Neko that attracts good luck and positive energy with its waving paw. This traditional lucky cat has its origins in Japan and has long been valued as a talisman.\n\nThe red colour of this lucky cat stands for courage. It symbolises the strength to take on challenges and move forward with confidence. This Maneki Neko red is a powerful symbol that creates a dynamic presence in any room. A strong, vibrant red colour that shines in any light source and does not lose any energy. In direct sunlight, the colour becomes even more intense, while reflections cause it to lose its matt look and become glossy. This waving cat is a real eye-catcher - bold, vibrant and always eye-catching.\n\nSpecial features of the Lucky Cat Red:\nTraditional Maneki Neko\nRed colour stands for courage and strength\nPerfect for the home or as a gift\n\nThe Lucky Cat Red is a simple but powerful symbol of courage.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330470_Lucky_Cat_Classic_warm_white_Schatten.jpg?v=1779801590",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Red"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Red-Courage.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Red"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-rot"
+    },
+    {
+      "id": 4464921804862,
+      "title": "Lucky Cat Neon Orange",
+      "handle": "winkekatze-neon-orange",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330437",
+      "description": "Lucky Cat Neon Orange - energy and happiness for your home\n\nThe Lucky Cat Neon Orange is a classic Maneki Neko that attracts good luck and positive energy with its waving paw. This traditional Japanese lucky cat has been a popular symbol of prosperity and good fortune for centuries.\n\nThe orange colour of this Maneki Neko Neon Orange stands for energy. Its bright, eye-catching design provides a powerful accent in any room. Whether on the desk, on the shelf or as a gift - this cat brings a special dynamic to its surroundings with its vibrant colour. A real statement in bright neon orange - powerful, radiant and hard to miss. But as soon as the sun hits it directly, the colour shows a surprising ability to change: it becomes softer, brighter and almost restrained. A waving cat with two faces - sometimes full of energy, sometimes discreet, but always an eye-catcher!\n\nSpecial features of the Lucky Cat Neon Orange:\nTraditional Maneki Neko\nNeon orange colour stands for energy\nPerfect for the home and as a gift\n\nThe orange waving cat is a unique eye-catcher and an expressive symbol of energy.\n\nDie Winkekatze orange ist ein einzigartiger Blickfang und ein ausdrucksstarkes Symbol für Energie.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330437still1luckycatclassicneonorangeww72jpg-11819.jpg?v=1773930339",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Neon Orange"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Neon-Orange-Energy.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Neon Orange"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-neon-orange"
+    },
+    {
+      "id": 4464922034238,
+      "title": "Lucky Cat Moonlight",
+      "handle": "winkekatze-moonlight",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330439",
+      "description": "Lucky Cat Moonlight - glamour of inspiration\n\nThe silver Lucky Cat is a classic Maneki Neko, which has been revered for centuries as a symbol of good luck with its iconic gesture. Originally from Japan, it is regarded as a sign of positive energy and good luck.\n\nHer special feature is the moonlight colour, which stands for inspiration. This gives it an elegant appearance and makes it an extraordinary eye-catcher. Whether on the desk, on a shelf or as a gift - this waving cat blends harmoniously into any environment.\n\nDetails of the Lucky Cat Moonlight:\nTraditional Maneki Neko in an elegant design\nMoonlight colour with a soft shimmer\nSymbolises inspiration\nIdeal for decoration or as a gift idea\n\nThe Lucky Cat Moonlight combines tradition with modern elegance and brings a touch of inspiration to any room.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330439still1luckycatclassicmoonlightww72jpg-11823.jpg?v=1773930361",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Moonlight"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Moonlight-Inspiration.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Moonlight"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-moonlight"
+    },
+    {
+      "id": 7990469165320,
+      "title": "Lucky Cat Lilac",
+      "handle": "winkekatze-lila",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330544",
+      "description": "The Lucky Cat Lilac is a classic Maneki Neko that has been valued as a lucky charm in Japan for centuries. With its waving paw, it is traditionally seen as a sign of good luck and positive energy.\n\nIts subtle purple colour stands for optimism. The soft colouring gives the cat a harmonious and calm appearance that blends effortlessly into different environments. Whether on the desk, on the shelf or as a gift - this purple waving cat blends discreetly into its surroundings and yet adds a special accent.\n\nFeatures of the purple waving cat:\nTraditional Maneki Neko with a soft purple colour\nSubtle colouring as a symbol of optimism\nUnderstated, stylish design\nIdeal as a decoration or gift idea\n\nThe Lucky Cat Lilac combines traditional meaning with a subtle, unobtrusive shade of colour, adding a special but understated touch to any room. A delicate, pastel purple that becomes even softer in direct light and takes on a subtle, understated radiance. This colour always remains calm and elegant, even if it brightens slightly depending on the light.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330544still1lilacwarmwhite150dpijpg-11855.jpg?v=1773930806",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Lilac"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Lilac-Optimism.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Lilac"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-lila"
+    },
+    {
+      "id": 4464925081662,
+      "title": "Lucky Cat Violet",
+      "handle": "winkekatze-violett",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330465",
+      "description": "Lucky Cat Violet - a sign of self-confidence Our violet waving cat is a unique eye-catcher that combines tradition and modern design. Made from high-quality material, the cat stands out with its intense purple colour - an expression of self-confidence and individuality.\nIn its paw, the Lucky Cat holds a coin with the inscription ‘SEN MAN RYOU’, a traditional symbol of great wealth in Japanese culture. This inscription means 10 million gold pieces for you. A deep, intense violet colour that appears powerful and vibrant. In direct sunlight, the colour lightens slightly, but remains full of character and depth. This angular cat carries its strength with elegance and blends perfectly into any light. A deep, intense violet colour that appears powerful and vibrant. In direct sunlight, the colour lightens slightly, but remains full of character and depth. This angular cat carries its strength with elegance and blends perfectly into any light.\nProperties of the Lucky Cat Violet:\n\nClassic Maneki Neko with purple colouring\nSymbol of self-confidence\nDecorative element for various environments\n\nWhether as decoration or as a special gift - this purple waving cat is a stylish element for any setting.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330465still1luckycatclassicvioletwarmwhite150dpijpg-11835.jpg?v=1773930530",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Violet"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Violet-Self-Confidence.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Violet"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-violett"
+    },
+    {
+      "id": 8007368081672,
+      "title": "Lucky Cat Cosmic Edition Earth Shiny Blue",
+      "handle": "lucky-cat-cosmic-edition-earth-shiny-blue",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "360010",
+      "description": "If there is one thing that has fascinated us since the beginning of mankind, it is the universe! Whether it's the impressive starry sky or speculating about life in distant galaxies, there's no question that the uncertainty of the unknown causes the universe to have a captivating effect.But whether you believe in the power of the universe and the stars or not, everyone can use a little luck. And the Cosmic Cats will help you do just that! Each color in the Special Edition represents a specific planet in our solar system. The waving cat in the color Shiny Blue stands for Earth.\nThe Lucky Cat not only beckons luck, but also has a real collector's character! The special packaging of the Maneki Neko serves as a practical pedestal to put the Cosmic Cat in the foreground on the shelf. Who knows, maybe one day all eight cosmic cats will decorate your room. An intense metallic blue that shines deep and bright. This waving cat attracts everyone's attention and becomes even more vibrant in direct sunlight: the colour tone becomes lighter and the blue begins to shine more brightly. A shiny, powerful colour that constantly reveals new facets depending on the incidence of light. A radiant, shiny golden yellow that glows beautifully in the light. This waving cat has a warm, noble radiance that becomes even more intense and shiny in direct sunlight. A special colour that unfolds its charm from every angle and takes on an even more vibrant shine with every incidence of light.\nWhich planet is your lucky planet? If you don't like our blue planet, you might like Mars a little better - check out the Cosmic Cat in Shiny Copper!",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360010stillluckycatcosmiceditionshinyblue150.jpg?v=1712936805",
+        "width": 2049,
+        "height": 2048,
+        "alt": "Lucky Cat Cosmic Edition Earth Shiny Blue"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Blue-Earth.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Cosmic Edition Earth Shiny Blue"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/lucky-cat-cosmic-edition-earth-shiny-blue"
+    },
+    {
+      "id": 4801971585086,
+      "title": "Lucky Cat Dark Blue",
+      "handle": "winkekatze-dunkelblau",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330471",
+      "description": "Lucky Cat Dark Blue - a symbol of honesty\n\nThe Lucky Cat Dark Blue in an elegant dark blue colour is a traditional maneki neko, which is known in Japan as a lucky charm and symbol of prosperity. In its paw, the dark blue waving cat holds a coin with the inscription ‘SEN MAN RYOU’, which means ‘10 million gold pieces for you’.\n\nThe dark blue design of this blue waving cat symbolises honesty. The deep colour radiates calm and confidence, making it a stylish and symbolic accessory for any home or office. A deep, mysterious dark blue - almost like the night sky just before midnight. But as soon as the sun's rays touch it, it reveals a softer side and its blue becomes softer, almost like the sea at dawn. A play of colours that never gets boring!\n\nFeatures of the Lucky Cat Dark Blue:\nTraditional Maneki Neko in dark blue colour\nSymbol of honesty\nFits perfectly in different environments\n\nThe Lucky Cat Dark Blue is a noble symbol of honesty and has a calm, trusting aura with its deep blue colour.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330471luckycatclassicwarmwhiteschattenijpg-11851.jpg?v=1773930653",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Dark Blue"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Dark-Blue-Honesty.jpg?v=1743148238",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Maneki Neko Bedeutung"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-dunkelblau"
+    },
+    {
+      "id": 4464725524542,
+      "title": "Lucky Cat Light Blue",
+      "handle": "winkekatze-hellblau",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330432",
+      "description": "Lucky Cat Light Blue - Gentle elegance in light blue\n\nIn its paw, the blueLucky Cat holds a coin with the inscription ‘SEN MAN RYOU’, which means ‘10 million gold pieces for you’. This traditional symbol symbolises wealth and prosperity and gives the figurine its characteristic charm.\n\nThe blue Lucky Cat is presented in a soft light blue colour that stands for tenderness. Its subtle colour tone creates a harmonious look and makes it a stylish addition to a wide variety of environments. Whether on the desk, on the shelf or as a gift - its classic design fits in everywhere. A soft, pastel green - like the first hint of spring. It changes its intensity depending on the light, sometimes soft and subtle, sometimes more vibrant, as if nature itself is awakening in it. A colour that plays with the light! A delicate, light blue that is reminiscent of the sky on a clear day. In direct sunlight, the colour becomes somewhat softer and more pastel, giving it a calming, almost dreamy appearance. A soft colour that changes again and again depending on the light.\n\nFeatures of the light blue waving cat:\nTraditional Maneki Neko in a light blue colour scheme\nSymbol of tenderness\nTimeless and simple design\n\nThe Lucky Cat Light Blue combines a soft colour scheme and blends discreetly into any ambience.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330432still1luckycatclassiclightblueww72jpg-11803.jpg?v=1773930243",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Light Blue"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Light-Blue-Tenderness.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Light Blue"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-hellblau"
+    },
+    {
+      "id": 10595312926984,
+      "title": "Lucky Cat Turquoise",
+      "handle": "winkekatze-turkis",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330553",
+      "description": "The Donkey Lucky Cat in turquoise - a sign of genuine friendship\nFriendship doesn't need big words - sometimes a little wave is enough. Our Donkey waving cat in turquoise is a loving symbol of genuine connection, trust and harmony. The calm, clear color radiates positive vibes and reminds us how valuable good friendships are in everyday life.\n​\nWhether as a gift for a best friend, as a loving decoration for shared spaces or as a reminder for more solidarity - this Lucky Cat brings warmth and meaning into every home.\n\nIts modern, minimalist design makes it a stylish eye-catcher - and an emotional statement at the same time. Turquoise is a color that does not impose, but connects. And that's exactly what makes this Lucky Cat so special.\n\nProduct details:",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330553-still-1-lucky-cat-classic-turquoise-ww-72jpg-10969.jpg?v=1763020328",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Turquoise"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/winkekatze-turkis"
+    },
+    {
+      "id": 4464790601790,
+      "title": "Lucky Cat Galaxy",
+      "handle": "winkekatze-galaxy",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330440",
+      "description": "Black Lucky Cat - elegance in a galaxy lookThe black lucky cat carries a coin engraved with ‘SEN MAN RYOU’ in its paw, which means ‘10 million gold pieces for you’. This traditional symbol symbolises wealth and prosperity in Japan and makes the Maneki Neko a special decorative element.Its unique galaxy design - black with a subtle silver shimmer - gives this figurine an extraordinary look. The colour scheme stands for unity and stands out from classic versions thanks to its shimmering effect. Whether on the shelf, on the desk or as a gift - this black Maneki Neko blends stylishly into any environment.A classic, matt black that shows its own character in any light. While it remains deep and dark in most places, in certain lighting conditions it can appear lighter in some areas - a subtle reflection that gives the cat an interesting, almost lively touch.Features of the Lucky Cat Galaxy:\nGalaxy colour: black with a soft silver shimmer\nSymbol of unity\nSimple but eye-catching design\n\nThe Lucky Cat Galaxy impresses with its special galaxy colour scheme - an eye-catcher.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330440still1luckycatclassicgalaxyww72jpg-11827.jpg?v=1773930466",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Galaxy"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Galaxy-Unity.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Galaxy"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-galaxy"
+    },
+    {
+      "id": 11549593895176,
+      "title": "Lucky Cat Mini Shiny Black „Basira“",
+      "handle": "lucky-cat-shiny-black-mini-basira",
+      "productType": "Winkekatze",
+      "sku": "340012",
+      "description": "The Lucky Cat Shiny Black Mini “Basira” is your gentle reminder that strength doesn’t always have to be loud. She wears the shining black of the Egyptian night – mysterious, protective, deep – and at 10 cm she fits anywhere: on your bedside table, next to your favourite book or beside your laptop.\nWith her new Egypt-inspired packaging, Mini Basira feels like a small treasure from an ancient temple shop. The box tells her story and makes it clear what she waves for – gentleness, compassion and quiet inner strength.\n\nOn the packaging, she introduces herself like this:\n\n🖤 I am Basira. I whisper where others shout.\n\nHello, I am Basira. My name sounds like a gentle breeze passing through the pillars of an ancient temple. I wear the shining black of the Egyptian night – mysterious, protective, deep. I believe in gentleness, in quiet strength, in the soft heart behind every determined look. I wave for compassion, mindfulness and the trust that sometimes fewer words say more.\nI'm here if you need to be reminded that gentleness is often the greatest power.\n\nMini Basira is a beautiful way to say “Take care of yourself”, “I see you” or “You don’t have to be loud to be strong” – without a long message. You can display her on her own or pair her with Mahetia in gold as a small duo of justice and gentleness.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/340012-dp-myneko-se-lucky-cat-mini-shiny-black-still-ww-72jpg-11667.jpg?v=1775555341",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Mini Shiny Black „Basira“"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-black-mini-basira"
+    },
+    {
+      "id": 4464924885054,
+      "title": "Lucky Cat Glossy Black",
+      "handle": "lucky-cat-special-winkekatze-schwarz",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330464",
+      "description": "Egyptian cat goddesses in exclusive packaging.The Lucky Cat in glossy black is a gentle cat mother that ensures fertility. Not only does it beckon for happiness, it also protects against negative influences.\nIts pleasant appearance enriches every room. A deep, glossy black that can mysteriously take on a hint of green shimmer depending on the light. This waving cat is always elegant and fascinating, with a colour spectrum that constantly changes under different lighting conditions. In Egyptian mythology she is called Bastet, the cat goddess.\nThe color black stands for fertility.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330464still1luckycatclassicegyptglossyblackww72jpg-11941.jpg?v=1773934898",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Glossy Black"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Black-Gentleness.jpg?v=1743148237",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Glossy Black"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/lucky-cat-special-winkekatze-schwarz"
+    },
+    {
+      "id": 6619685355582,
+      "title": "Lucky Cat Black",
+      "handle": "winkekatze-schwarz",
+      "productType": "Winkekatze | Maneki Neko",
+      "sku": "330466",
+      "description": "Lucky Cat Black - classic elegance in its purest formIn its raised paw, the Lucky Cat Black holds a coin embossed with ‘SEN MAN RYOU’, which means ‘10 million gold pieces for you’. This symbol of prosperity and wealth lends the figure its traditional character.In a deep black colour, this Lucky Cat Black embodies pure elegance. Its simple but striking design fits into any environment and adds a stylish accent - whether on a desk, shelf or as a decorative detail in other rooms.Features of the Lucky Cat Black:\nClassic design in deep black\nSymbol of elegance\nTimeless look for different furnishing styles\n\nThe black lucky cat combines traditional symbolism with a minimalist aesthetic and remains a discreet but elegant eye-catcher.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330466luckycatblackwarmwhiteschattenjpg-11839.jpg?v=1773930493",
+        "width": 2126,
+        "height": 2126,
+        "alt": "Lucky Cat Black"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Black-Elegance.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Black"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/winkekatze-schwarz"
+    },
+    {
+      "id": 9553297899784,
+      "title": "Lucky Cat Gaming - Player One",
+      "handle": "lucky-cat-gaming-player-one",
+      "productType": "Lucky Cat",
+      "sku": "360006",
+      "description": "Player One is a true leader who always leads by example. The Limited Gaming Cat never shies away from a fight when justice is on the line. The shiny gradient from Ice Blue to Hot Pink perfectly reflects the character of this waving cat. This Gaming Cat is strong, confident, and cool — but when it comes to justice and virtue, her emotional side quickly shines through. This Lucky Cat from our Gaming Cat Limited Edition is limited to 2,500 pieces and individually numbered on the special packaging. Behind the QR code on the box, you'll find a Maneki Neko mini-game developed in collaboration with Syndicats.\nPlayer One is virtue in its purest form — a true role model and loyal friend. The Gaming Cat embodies everything worth striving for, while also looking seriously cool. May your console never overheat, and may you always keep a cool head.\n\nCharacter: cool, strong, leader, just, confident, determined, virtuous\nCategory: Fighter\nMeaning: Virtue\nWeapon: Sword and Shield",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360006still1luckycatplayeroneblue-pinkvanilla72jpg.jpg?v=1731945982",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Gaming - Player One"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-gaming-player-one"
+    },
+    {
+      "id": 9553297932552,
+      "title": "Lucky Cat Gaming - Player Two",
+      "handle": "lucky-cat-gaming-player-two",
+      "productType": "Lucky Cat",
+      "sku": "360007",
+      "description": "Without Player Two, we would probably just sit in front of our consoles like robots and emotionlessly complete mission after mission. The lucky cat in our four-piece Gaming Cat Limited Edition stands for care and belief in your own strength. With its emotionality and love, which is reflected in its color gradient from shiny rose to honorable gold, it has a healing effect. At first glance, it doesn't appear to be a fighter, but its true power unfolds through the divine energy that flows through it.\nPlayer Two is emphatic and knows that even great warriors sometimes need a shoulder or a kind word. Its emotionality is often ridiculed and interpreted as fear or too much caution, but it is only aware that love can unleash the most powerful forces.\n\nPlayer Two is part of the limited Gaming Cat Edition from Donkey in cooperation with Syndicats and is limited to 2,500 pieces. The number of your lucky cat is noted on the matching packaging. You can also access the Maneki Neko mini-game powered by Syndicats via a QR code. Bring harmony and faith to your gaming space and let Player Two support you on every mission.\nCharacter: loving, sometimes unintentionally funny, rather anxious, but very caring and emotional, harmonious, absolute team player\n\nCategory: Priest/healer\nMeaning: Caring/faith\nWeapon: Crystal necklace",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360007still1luckycatplayertwoyellow-pinkvanilla72jpg.jpg?v=1731945994",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Gaming - Player Two"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-gaming-player-two"
+    },
+    {
+      "id": 9553297965320,
+      "title": "Lucky Cat Gaming - Player Three",
+      "handle": "lucky-cat-gaming-player-three",
+      "productType": "Lucky Cat",
+      "sku": "360008",
+      "description": "If you're looking for the Gaming Cat Player Three, it's probably sitting in a forest clearing somewhere, meditating. It feels most at home in harmony with nature and finds its inner peace and balance. But don't let Player Three's modesty and reserve fool you, because inside, the Gaming Cat is always focused and ready to fight.\nPlayer Three has little use for the hustle and bustle of the city. In the forest, however, the lucky cat from the limited Gaming Cat Edition thrives. It lives the life of a modest, almost ascetic monk and can unleash its full power within seconds. At the same time, it is always at peace with itself. Player Three is in constant communication with nature and only gets nervous if it spends too long in the \"concrete and steel hell\" - as it calls cities.\n\nThis lucky cat is often said to be able to communicate with animals and plants. Player Three always ensures balance and inner equilibrium at your gaming desk.\n\nThe Gaming Cat Edition is limited to 2,500 pieces per player. It also comes with a Maneki Neko mini-game powered by Syndicats thanks to the QR code on the special packaging.\nCharacter: rather quiet and reserved, at peace with himself, in balance with nature, self-confident but modest, almost ascetic, rather lone fighter, very rational\n\nCategory: Druid/monk\nMeaning: Modesty\nWeapon: Stick",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360008still1luckycatplayerthreegreen-blue72-2jpg.jpg?v=1731944057",
+        "width": 2304,
+        "height": 2304,
+        "alt": "Lucky Cat Gaming - Player Three"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-gaming-player-three"
+    },
+    {
+      "id": 9553298030856,
+      "title": "Lucky Cat Gaming - Player Four",
+      "handle": "lucky-cat-gaming-player-four",
+      "productType": "Lucky Cat",
+      "sku": "360009",
+      "description": "Fortunately, Player Four has chosen the good side, because otherwise it would make an excellent villain. This Gaming Cat's greatest strength is its cunning. It rarely attacks directly and always has an ace up its sleeve. Her methods are often dubious, but very effective, because for this Gaming Cat only the result counts.\nSome claim that Player Four is actually already dead, but has found a way to return and wander between the worlds. Its shadowy movements and magical tricks cause fear and skepticism among many. Even though nobody trusts this lucky cat completely - and rightly so - it has a big heart. With its mystical abilities, Player Four is the perfect imperfect anti-hero. Even in your gaming room, it is always at your side with cunning ideas if you get stuck. Think unconventionally and let Player Four get you out of your comfort zone.\n\nJust like the other three Gaming Cats, Player Four is limited to 2,500 pieces and comes with your individual number on the packaging. You can also use the QR code on the special packaging to dive straight into a Maneki Neko mini-game powered by Syndicats.\n\nCharacter: unconventional, eccentric, cunning, clever, esoteric, mystical, can walk between worlds\n\nCategory: Thief/Witch\nMeaning: Cunning\nWeapon: Sickle/voodoo doll",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360009still2luckycatplayerfourpurple-green72jpg.jpg?v=1731944060",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Gaming - Player Four"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-gaming-player-four"
+    },
+    {
+      "id": 11991716888840,
+      "title": "Lucky Cat Special Edition Bubble Blue \"Avara\"",
+      "handle": "lucky-cat-special-edition-bubble-blue-avara",
+      "productType": "Lucky Cat",
+      "sku": "360064",
+      "description": "Die Lucky Cat Avara ist deine Einladung, alles ein bisschen leichter zu nehmen. Ihr Farbton Bubble Blue ist an die Miss Pompadour Trendfarbe 2026 „Blau mit Seifenblasen“ angelehnt – ein Blau, das im Licht schimmert wie Seifenblasen und sofort nach freiem Durchatmen aussieht.\n\nAuf Kommode, Sideboard oder Schreibtisch wirkt Avara wie ein kleiner Reminder: Du musst nicht alles schwer machen. Manchmal reicht ein Schritt zurück, ein tiefer Atemzug, ein sanfter Blick auf deine To-do-Liste.\n\nAvara stellt sich dir so vor:\n\n💙 Ich bin Avara. Ich mache es dir leicht.\n\nHallo, ich stehe für Leichtigkeit. Mein Blau ist an die Trendfarbe 2026 von Miss Pompadour angelehnt – „Blau mit Seifenblasen“. Es schimmert wie Luftblasen im Licht und erinnert daran, frei zu atmen und Gedanken schweben zu lassen.\n\nIch winke für Gelassenheit, einen klaren Kopf – und für das Gefühl, dass alles leichter wird, wenn du es sanft angehst.\n\nDu kannst Avara:\n\nneben deine Miss-Pompadour-Farbproben oder -Wandfarbe stellen\n\nals kleines Ritual auf deinem Schreibtisch nutzen – hinsehen, atmen, entspannen\n\nverschenken an Menschen, die sich mehr Leichtigkeit wünschen\n\nBesonders schön wirkt sie in Kombination mit anderen Lucky Cats – als eigener Charakter in deiner Interior-Geschichte.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360064-dp-myn-lucky-cat-shiny-bubble-still-ww-72jpg-12035.jpg?v=1780047409",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Special Edition Bubble Blue \"Avara\""
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-special-edition-bubble-blue-avara"
+    },
+    {
+      "id": 12011668406536,
+      "title": "Lucky Cat Helga - W:O:A Limited Edition",
+      "handle": "winkekatze-helga-w-o-a-limited-edition",
+      "productType": "Lucky Cat",
+      "sku": "360110",
+      "description": "Helga has arrived. And she is not just waving. She is rocking.\n\nOur famous Lucky Cat has dressed up for Wacken Open Air – in full Black Metal, of course. To celebrate the 35th anniversary of the legendary festival, we teamed up with W:O:A to turn our classic Lucky Cat into a heavy metal collector’s piece: Helga, the first cat that brings good luck while throwing the horns.\n\nOn her back, she proudly carries the W:O:A logo; on her waving arm, you’ll find the iconic Bullhead. And because this much metal deserves more than an ordinary box, Helga comes in a specially designed collab packaging.\n\nHer name? Helga, obviously. Anyone who has ever spent time on a german festival campsite knows why. And everyone else can simply shout it. Someone will answer.\n\nThe W:O:A lucky cat Helga is limited to 5,000 pieces and only available while stocks last.\n\nPlease note: This item is available for pre-order. Shipping will take place around the festival period or afterwards.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/MYNEKO-Wacken-Helga-Front-Pre-Sale.jpg?v=1782826669",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Helga - W:O:A Limited Edition"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/winkekatze-helga-w-o-a-limited-edition"
+    }
+  ]
+}
