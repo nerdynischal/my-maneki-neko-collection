@@ -17,13 +17,19 @@
   text-transform: uppercase;
 }
 
-.owned-count {
-  margin-left: 0.18em;
+.collection-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0 0;
   color: var(--muted);
-  font-size: 0.36em;
-  font-weight: 500;
-  line-height: 0;
-  vertical-align: super;
+  font-size: 0.88rem;
+  line-height: 1.4;
+}
+
+.collection-summary strong {
+  color: var(--text);
+  font-weight: 650;
 }
 
 .catalog {
@@ -50,6 +56,11 @@
   position: relative;
   min-width: 0;
   background: var(--bg);
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
 }
 
 .product::after,
@@ -202,52 +213,11 @@
   opacity: 0.62;
 }
 
-.owned-toggle {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  display: grid;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  place-items: center;
-  border: 1px solid var(--grid-line);
-  border-radius: 50%;
-  color: var(--bg);
-  background: rgb(247 246 242 / 42%);
-  cursor: pointer;
-  font: inherit;
-  font-size: 16px;
-  line-height: 1;
-  transition:
-    background 160ms ease,
-    transform 160ms cubic-bezier(0.23, 1, 0.32, 1),
-    opacity 160ms ease;
-}
-
-.owned-toggle[aria-pressed='true'] {
-  background: var(--grid-line);
-}
-
-.owned-toggle:hover {
-  background: rgb(247 246 242 / 72%);
-}
-
-.owned-toggle[aria-pressed='true']:hover {
-  background: var(--text);
-}
-
-.owned-toggle:active {
-  transform: scale(0.96);
-}
-
-.owned-toggle:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 3px;
-}
-
 .product-details {
-  min-height: 74px;
+  display: flex;
+  flex: 1;
+  min-height: 176px;
+  flex-direction: column;
   padding: 16px 18px;
   border-top: 1px solid var(--grid-line);
 }
@@ -262,28 +232,110 @@
 
 .read-more {
   display: inline-flex;
-  width: fit-content;
-  margin-top: 10px;
-  padding: 0;
-  border: 0;
-  color: var(--muted);
-  background: transparent;
+  width: 100%;
+  min-height: 34px;
+  margin-top: 6px;
+  padding: 7px 12px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  background: var(--surface);
   cursor: pointer;
   font: inherit;
-  font-size: 14px;
-  line-height: 1.2;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  transition:
+    color 160ms ease,
+    background 160ms ease,
+    transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 
-.read-more:hover {
-  color: var(--text);
+.read-more:active {
+  transform: scale(0.97);
 }
 
 .read-more:focus-visible,
+.status-action:focus-visible,
 .modal-close:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
+}
+
+.status-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: auto;
+}
+
+.status-action {
+  display: inline-flex;
+  min-width: 0;
+  min-height: 34px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 8px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--muted);
+  background: var(--surface);
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    color 160ms ease,
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.status-action span {
+  font-size: 13px;
+}
+
+.status-action[aria-pressed='true'][data-status='owned'] {
+  border-color: var(--grid-line);
+  color: var(--bg);
+  background: var(--grid-line);
+}
+
+.status-action[aria-pressed='true'][data-status='next'] {
+  border-color: var(--next-border);
+  color: var(--next-text);
+  background: var(--next-bg);
+}
+
+.status-action:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .read-more:hover {
+    color: var(--bg);
+    background: var(--grid-line);
+  }
+
+  .status-action:hover {
+    border-color: var(--grid-line);
+    color: var(--text);
+  }
+
+  .status-action[aria-pressed='true'][data-status='owned']:hover {
+    color: var(--bg);
+    background: var(--text);
+  }
+
+  .status-action[aria-pressed='true'][data-status='next']:hover {
+    border-color: var(--next-text);
+    color: var(--next-text);
+  }
 }
 
 .modal-backdrop {
@@ -409,7 +461,7 @@
   }
 
   .product-details {
-    min-height: 92px;
+    min-height: 176px;
     padding: 12px;
   }
 

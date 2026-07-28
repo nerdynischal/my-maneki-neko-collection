@@ -4,6 +4,8 @@ import type { Product, ProductImage } from '../types'
 
 type ProductCardProps = {
   isOwned: boolean
+  isNextToBuy: boolean
+  onNextToBuyToggle: (productId: number) => void
   onOwnedToggle: (productId: number) => void
   product: Product
   onReadMore: (product: Product) => void
@@ -11,6 +13,8 @@ type ProductCardProps = {
 
 export function ProductCard({
   isOwned,
+  isNextToBuy,
+  onNextToBuyToggle,
   onOwnedToggle,
   product,
   onReadMore,
@@ -64,18 +68,35 @@ export function ProductCard({
             ))}
           </div>
         ) : null}
-        <button
-          aria-pressed={isOwned}
-          aria-label={`Mark ${product.title} as ${isOwned ? 'not owned' : 'owned'}`}
-          className="owned-toggle"
-          onClick={() => onOwnedToggle(product.id)}
-          type="button"
-        >
-          <span aria-hidden="true">{isOwned ? '✓' : ''}</span>
-        </button>
       </div>
       <div className="product-details">
         <h2>{product.title}</h2>
+        <div
+          aria-label={`Collection status for ${product.title}`}
+          className="status-actions"
+          role="group"
+        >
+          <button
+            aria-pressed={isOwned}
+            className="status-action"
+            data-status="owned"
+            onClick={() => onOwnedToggle(product.id)}
+            type="button"
+          >
+            <span aria-hidden="true">{isOwned ? '✓' : '○'}</span>
+            Owned
+          </button>
+          <button
+            aria-pressed={isNextToBuy}
+            className="status-action"
+            data-status="next"
+            onClick={() => onNextToBuyToggle(product.id)}
+            type="button"
+          >
+            <span aria-hidden="true">{isNextToBuy ? '★' : '☆'}</span>
+            Buy next
+          </button>
+        </div>
         <button
           className="read-more"
           onClick={() => onReadMore(product)}

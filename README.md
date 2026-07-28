@@ -11,10 +11,10 @@ The app imports the Maneki Neko collection, keeps only the cat figures, removes 
 - Duplicate size variants are collapsed so only the normal figure is shown
 - Product tiles use carousel images from the product and read-more content
 - Product descriptions open in an in-app modal
-- Owned products can be toggled from the tile image
-- Owned state is saved in `localStorage`
-- Owned products move to the beginning of the grid
-- The page headline shows owned/total progress, for example `(2/40)`
+- Owned and next-to-buy status can be toggled from each product tile
+- Owned and next-to-buy states are saved in `localStorage`
+- Owned figures appear first, followed by figures marked as next to buy
+- The page summary shows owned, next-to-buy, and total counts
 
 ## Getting Started
 
@@ -84,4 +84,4 @@ In the GitHub repository settings, set Pages to deploy from **GitHub Actions**.
 
 ## Notes
 
-Ownership is personal to the current browser and device. It is stored under the `maneki-neko-owned-products` localStorage key and is not synced to a backend.
+Ownership and next-to-buy choices are personal to the current browser and device. They are stored under the `maneki-neko-owned-products` and `maneki-neko-next-to-buy-products` localStorage keys and are not synced to a backend.
