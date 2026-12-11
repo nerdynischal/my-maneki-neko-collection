@@ -7,6 +7,7 @@ export type ProductImage = {
 
 export type Product = {
   id: number
+  previousIds?: number[]
   title: string
   handle: string
   productType: string

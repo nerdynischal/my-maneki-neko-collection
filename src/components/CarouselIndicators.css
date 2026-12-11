@@ -1,0 +1,73 @@
+.carousel-dots {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 999px;
+  background: rgb(255 253 250 / 52%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(16px) saturate(150%);
+  box-shadow:
+    0 3px 12px rgb(29 27 24 / 10%),
+    inset 0 1px 0 rgb(255 255 255 / 80%);
+}
+
+.carousel-dots button {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.carousel-dots button::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.carousel-dots button[aria-current='true'] {
+  border-color: rgb(255 255 255 / 85%);
+  background: rgb(255 253 250 / 80%);
+  box-shadow:
+    0 1px 4px rgb(29 27 24 / 10%),
+    inset 0 1px 0 rgb(255 255 255 / 90%);
+}
+
+.carousel-dots button[aria-current='true']::after {
+  width: 12px;
+  border-radius: 999px;
+  background: var(--text);
+}
+
+.carousel-dots button:active {
+  background: rgb(255 253 250 / 95%);
+}
+
+.carousel-dots button:focus-visible {
+  outline-offset: 1px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .carousel-dots button:hover {
+    background: rgb(255 253 250 / 70%);
+  }
+}
+
+@supports not (
+  (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
+) {
+  .carousel-dots {
+    background: rgb(255 253 250 / 94%);
+  }
+}

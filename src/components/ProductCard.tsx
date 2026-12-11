@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import type { CSSProperties } from 'react'
 import type { Product, ProductImage } from '../types'
+import { CarouselIndicators } from './CarouselIndicators'
 
 type ProductCardProps = {
   isOwned: boolean
@@ -28,7 +28,7 @@ export function ProductCard({
   return (
     <article
       className="product"
-      style={{ viewTransitionName: `product-${product.id}` } as CSSProperties}
+      style={{ viewTransitionName: `product-${product.id}` }}
     >
       <div className="product-carousel">
         {slides.length > 0 ? (
@@ -36,9 +36,10 @@ export function ProductCard({
             className="carousel-track"
             style={{ transform: `translateX(-${activeSlide * 100}%)` }}
           >
-            {slides.map((image) => (
+            {slides.map((image, index) => (
               <div
                 className="product-image"
+                aria-hidden={activeSlide !== index}
                 key={`${product.id}-${image.src}`}
               >
                 <img
@@ -56,17 +57,12 @@ export function ProductCard({
         )}
 
         {hasMultipleSlides ? (
-          <div className="carousel-dots">
-            {slides.map((image, index) => (
-              <button
-                aria-label={`Show image ${index + 1} for ${product.title}`}
-                aria-current={index === activeSlide ? 'true' : undefined}
-                key={`${product.id}-dot-${image.src}`}
-                onClick={() => setActiveSlide(index)}
-                type="button"
-              />
-            ))}
-          </div>
+          <CarouselIndicators
+            activeIndex={activeSlide}
+            count={slides.length}
+            onSelect={setActiveSlide}
+            title={product.title}
+          />
         ) : null}
       </div>
       <div className="product-details">

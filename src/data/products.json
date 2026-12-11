@@ -1,9 +1,9 @@
 {
   "source": "https://donkey-products.com/en/collections/manekineko/products.json?limit=250",
-  "generatedAt": "2026-07-01T20:49:31.196Z",
-  "totalSourceProducts": 86,
-  "includedCount": 40,
-  "excludedCount": 46,
+  "generatedAt": "2026-12-11T15:02:14.050Z",
+  "totalSourceProducts": 97,
+  "includedCount": 45,
+  "excludedCount": 52,
   "products": [
     {
       "id": 10608143827208,
@@ -137,6 +137,22 @@
       "url": "https://donkey-products.com/en/products/winkekatze-mini-mint-mei"
     },
     {
+      "id": 12364318605576,
+      "title": "Lucky Cat Shiny Green \"Oraya\"",
+      "handle": "lucky-cat-shiny-green-oraya",
+      "productType": "Lucky Cat",
+      "sku": "360065",
+      "description": "What else is out there? – Oraya in Shiny Green\n\nYou could just stay where you are. Oraya thinks that sounds pretty boring.\n\nHi, I’m Oraya. I stand for curiosity and I’m part of DONKEY’s Explorer Edition. My glossy Shiny Green surface catches the light differently from every angle – which suits me perfectly. After all, I’m here to look closer, ask questions and find out what might be waiting around the next corner.\n\nWith every wave, Oraya reminds you of that little “What if?” behind so many great discoveries. Try something for the first time. Learn something you didn’t know yesterday. Or simply take another look – you never know what you might find.\n\nAs part of the Explorer Edition, Oraya is one of two shiny Lucky Cats made for people who approach life with an open mind. Because staying curious about the world is a pretty good way to discover more of it.\n\nAnd explorers come in different sizes: Oraya is available in 15 cm and as a 10 cm Mini.\n\nSo keep your eyes open. Oraya thinks there’s more to discover.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360065-still-1-lucky-cat-classic-shiny-green-72-wwjpg-12204.jpg?v=1792504314",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Shiny Green \"Oraya\""
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-green-oraya"
+    },
+    {
       "id": 4733170516030,
       "title": "Lucky Cat Mint Green",
       "handle": "winkekatze-mint-gesundheit",
@@ -181,29 +197,6 @@
         }
       ],
       "url": "https://donkey-products.com/en/products/winkekatze-vivid-green"
-    },
-    {
-      "id": 9495084237064,
-      "title": "Lucky Cat Cosmic Edition Uranus Shiny Teal",
-      "handle": "lucky-cat-cosmic-edition-uranus-shiny-teal",
-      "productType": "Lucky Cat",
-      "sku": "360015",
-      "description": "The vast expanse of the universe has always held a tremendous fascination for humanity, and the mysterious dynamics of the cosmos continue to elude our understanding. But regardless of whether you believe in galactic forces or not, one thing is certain: everyone could use an extra dose of luck in their lives!And that's exactly what the Cosmic Cats are for! Each cat in the special edition represents a different planet in our solar system and beckons good fortune your way with their tireless waving. Now, the planet Uranus has joined the party, embodied by a waving cat in a shiny teal hue.\nBut it's not just the cat itself that's a collector's item! The packaging itself is a work of art, serving as a stylish pedestal to showcase your lucky cat on the shelf and draw attention to it. Be sure to check out the other colors of the Cosmic Cats – who knows, maybe one day your home will be adorned with the entire solar system. An intense green with a hint of blue that looks vibrant and fascinating on its shiny, reflective surface. In direct sunlight, the colour lightens slightly, but remains deep and strong. This waving cat impresses with a strong, ever-changing radiance that changes depending on the light and surroundings.",
-      "image": {
-        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360015stillluckycatcosmiceditionshinyteal72png.png?v=1727341732",
-        "width": 2049,
-        "height": 2048,
-        "alt": "Lucky Cat Cosmic Edition Uranus Shiny Teal"
-      },
-      "readMoreImages": [
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Teal-Uranus.jpg?v=1743148238",
-          "width": 480,
-          "height": 401,
-          "alt": "Lucky Cat Cosmic Edition Uranus Shiny Teal"
-        }
-      ],
-      "url": "https://donkey-products.com/en/products/lucky-cat-cosmic-edition-uranus-shiny-teal"
     },
     {
       "id": 4464920789054,
@@ -252,7 +245,7 @@
       "sku": "330431",
       "description": "Lucky Cat Yellow - a symbol of prosperity and luckThe Lucky Cat Yellow is a traditional lucky charm from Japan that has been treasured for centuries thanks to its long history and significance. The Maneki Neko, the famous waving cat, is said to attract good luck with its raised paw and bring prosperity to its owners.The yellow colour of this waving cat stands for prosperity. The yellow waving cat is a powerful talisman that creates a positive atmosphere in your home or business.Special features of the yellow waving cat:\n\nTraditional Japanese lucky charm\nYellow colour stands for prosperity and success\nIdeal for the home, office or as a gift\n\nGet the yellow waving cat and invite prosperity into your life. A delicate, friendly yellow colour that is reminiscent of warm rays of sunshine. But as soon as the light fades, it shows its radiant side and shines more intensely - almost as if the cat is harbouring the light within itself. A play of colours full of positive energy! A delicate, friendly yellow colour that is reminiscent of warm rays of sunshine. But as soon as the light fades, it shows its radiant side and shines more intensely - almost as if the cat is harbouring the light within itself. A play of colours full of positive energy!",
       "image": {
-        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330431still1luckycatclassicyellowww72jpg-11799.jpg?v=1773928916",
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330431-lc-yellow-shop-70dpi-classicjpg-12301.jpg?v=1793106994",
         "width": 2048,
         "height": 2048,
         "alt": "Lucky Cat Yellow"
@@ -268,43 +261,21 @@
       "url": "https://donkey-products.com/en/products/winkekatze-gelb"
     },
     {
-      "id": 11549593239816,
-      "title": "Lucky Cat Mini Shiny Gold „Mahetia“",
-      "handle": "lucky-cat-shiny-gold-mini-mahetia",
-      "productType": "Winkekatze",
-      "sku": "340010",
-      "description": "The Lucky Cat Shiny Gold Mini “Mahetia” is your small guardian of fair choices. She wears the warm gold of the sun and ancient temples – but in a mini size that fits anywhere: on your desk, in your hallway, next to your favourite book or on your nightstand.\nWith her new packaging, the Egypt-inspired look really comes to life: golden details, a sense of history and a short story that explains what Mahetia stands for – justice, clarity and balance. She’s more than a décor piece; she becomes a little reminder to pause, reflect and choose what feels right.\n\nOn the packaging, Mahetia introduces herself:\n\n✨ I am Mahetia. I see what is right.\n\nHi, I am Mahetia. My name sounds like an echo from the halls of the pharaohs. I wear the gold of the sun, the gods and ancient wisdom. I believe in balance, in fairness, in what is right. I wave for justice, clarity and the strength to always go your own way.\nI stand by you when you make decisions that unite the heart and the mind.\n\nMini Mahetia is a beautiful gift before a new job, a move, graduation – or whenever someone is standing at a crossroads. You can display her on her own or pair her with the Classic Mahetia and Shiny Black Basira from the Egypt Edition to create a small, symbolic set that feels both elegant and powerful.",
+      "id": 12346731495688,
+      "title": "Lucky Cat Shiny Gold \"Mahetia\"",
+      "handle": "lucky-cat-shiny-gold-mahetia",
+      "productType": "Lucky Cat",
+      "sku": "360060",
+      "description": "The Lucky Cat Shiny Gold “Mahetia” brings a touch of pharaoh magic into your home. As part of our Egypt Edition, she shines in deep gold and now returns with newly designed packaging that sets the stage for her story.\n\nIn this special edition, each waving cat stands for a strong value. Mahetia embodies Justice – balance, fairness and the courage to do what feels right. She’s your little reminder to stay true and fair, to yourself and to others.\n\nFor the first time, our waving cats are given names – and Mahetia is one of the first characters of this new era. On the packaging, she introduces herself:\n\n✨ I am Mahetia. I see what is right.\n\nHi, I am Mahetia. My name sounds like an echo from the halls of the pharaohs. I wear the gold of the sun, the gods and ancient wisdom. I believe in balance, in fairness, in what is right. I wave for justice, clarity and the strength to always go your own way.\nI stand by you when you make decisions that unite the heart and the mind.\n\nOn your desk as a symbol for fair decisions, in your living room as a golden statement piece or as a gift for someone who stands up for others: Mahetia reminds you to trust your inner compass.\n\nAnd the best part: the Lucky Cat Shiny Gold is now available not only in the classic size but also as a Mini – perfect for collecting, pairing with the Shiny Black from the Egypt Edition or gifting as a meaningful little treasure.",
       "image": {
-        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/340010-dp-myneko-se-lucky-cat-mini-shiny-gold-still-ww-72jpg-11634.jpg?v=1775555317",
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360060-still-1-lucky-cat-classic-egypt-shiny-gold-still-ww-72jpg-12198.jpg?v=1791885881",
         "width": 2048,
         "height": 2048,
-        "alt": "Lucky Cat Mini Shiny Gold „Mahetia“"
+        "alt": "Lucky Cat Shiny Gold \"Mahetia\""
       },
       "readMoreImages": [],
-      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-gold-mini-mahetia"
-    },
-    {
-      "id": 4464924819518,
-      "title": "Lucky Cat Glossy Gold",
-      "handle": "lucky-cat-special-winkekatze-goldca-15-x-10-5cm-kunststoff-ohne-batterie",
-      "productType": "Winkekatze | Maneki Neko",
-      "sku": "330463",
-      "description": "Special Edition - Egypt\nEgyptian cat goddess in exclusive packaging.\nLucky cat in shiny gold the guardian of good and helps you to make the right decision. A gleaming gold that sometimes has a classic glow, sometimes a soft, yellowish shimmer, depending on the light. This waving cat always shows its best side - but sometimes with a slightly different lustre. A real eye-catcher that never looks the same!\nThe color gold stands for justice.",
-      "image": {
-        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330463still1luckycatclassicegyptshinygoldww72jpg-11937.jpg?v=1773934875",
-        "width": 2048,
-        "height": 2048,
-        "alt": "Lucky Cat Glossy Gold"
-      },
-      "readMoreImages": [
-        {
-          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Gold-Justice.jpg?v=1743148238",
-          "width": 480,
-          "height": 401,
-          "alt": "Lucky Cat Glossy Gold"
-        }
-      ],
-      "url": "https://donkey-products.com/en/products/lucky-cat-special-winkekatze-goldca-15-x-10-5cm-kunststoff-ohne-batterie"
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-gold-mahetia",
+      "previousIds": [11549593239816]
     },
     {
       "id": 10595312894216,
@@ -454,6 +425,22 @@
       "url": "https://donkey-products.com/en/products/winkekatze-berry-red"
     },
     {
+      "id": 12364318671112,
+      "title": "Lucky Cat Shiny Red \"Milora\"",
+      "handle": "lucky-cat-shiny-red-milora",
+      "productType": "Lucky Cat",
+      "sku": "360066",
+      "description": "A warm welcome to the world – Milora in Shiny Red\n\nExploring the world is wonderful. The people you meet along the way can make it even better.\n\nHi, I’m Milora. I stand for warmheartedness and I’m part of DONKEY’s Explorer Edition. My glossy Shiny Red glows warm and bright – fitting for a Lucky Cat who believes that a kind word, an open door or a small gesture can make a surprisingly big difference.\n\nWith every wave, Milora is a reminder to meet others with warmth. It doesn’t have to be a grand gesture. Sometimes it’s asking someone how they are and really listening. Making room. Sharing something. Or simply showing another person that you’re there.\n\nTogether with Oraya, Milora completes the Explorer Edition. While Oraya stands for curiosity about everything the world has to offer, Milora brings warmheartedness to the people we meet along the way.\n\nCurious about the world. Warm towards its people.\n\nMilora is available in two sizes: 15 cm and as a 10 cm Mini.\n\nSo, open your heart. Milora is already waving hello.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360066-still-1-lucky-cat-classic-shiny-red-72-wwjpg-12212.jpg?v=1792504337",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Lucky Cat Shiny Red \"Milora\""
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-red-milora"
+    },
+    {
       "id": 4801970733118,
       "title": "Lucky Cat Red",
       "handle": "winkekatze-rot",
@@ -475,6 +462,22 @@
         }
       ],
       "url": "https://donkey-products.com/en/products/winkekatze-rot"
+    },
+    {
+      "id": 12420826988808,
+      "title": "Winkekatze Chocolate Brown \"Suya\"",
+      "handle": "lucky-cat-chocolate-brown-suya",
+      "productType": "Lucky Cat",
+      "sku": "330554",
+      "description": "Find your balance – with Suya>\n\nSometimes everything falls perfectly into place. And sometimes you’re juggling five things at once, wondering which way is up. That’s when Suya comes in.\n>\n\nHi, I’m Suya. I stand for balance. My warm Chocolate Brown feels grounded, calm and beautifully understated – a color that doesn’t need to shout to make an impression.\n\nAs DONKEY’s brown Lucky Cat, Suya gives you a little wave whenever it’s time to find your own rhythm. Not always faster, higher, further – sometimes just right. Place her on your desk, shelf or in your favorite corner. Her rich brown tone looks especially at home in natural and modern interiors.\n\nSuya also makes a meaningful gift for someone who could use a little reminder to find their balance every now and then.\n\nBecause sometimes the best direction to go is simply back to your center – with a little wave along the way.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330554-still-1-lucky-cat-classic-chocolate-brown-72-wwjpg-12262.jpg?v=1793798837",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Winkekatze Chocolate Brown \"Suya\""
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-chocolate-brown-suya"
     },
     {
       "id": 4464921804862,
@@ -567,6 +570,22 @@
         }
       ],
       "url": "https://donkey-products.com/en/products/winkekatze-violett"
+    },
+    {
+      "id": 12420827087112,
+      "title": "Winkekatze Blue \"Azumi\"",
+      "handle": "lucky-cat-blue-azumi",
+      "productType": "Lucky Cat",
+      "sku": "330555",
+      "description": "Azumi – the blue Lucky Cat for creative minds\n\nSome ideas come in the shower. Others in the middle of the night. And some simply wave at you.\n\nHi, I’m Azumi. I stand for creativity – for flashes of inspiration, imagination and all those ideas that start small but might just turn into something big. My bright blue is the color of an endless sky: clear, open and full of possibilities.\n\nAs DONKEY’s blue Lucky Cat, I feel right at home wherever ideas are born. Put me on your desk, in your studio, on a shelf or next to that notebook waiting for its first brilliant scribble. Every little wave is a reminder to stay curious, think differently and give even the wildest idea a chance.\n\nAnd because creativity doesn’t come in just one size, Azumi is available in two versions: Classic at 15 cm and Mini at 10 cm. Choose your favorite or bring the two together for an extra dose of inspiration.\n\nSo, make some room for new ideas. Azumi is already waving the next one your way.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/330555-still-1-lucky-cat-classic-blue-72-wwjpg-12272.jpg?v=1793798863",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Winkekatze Blue \"Azumi\""
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-blue-azumi"
     },
     {
       "id": 8007368081672,
@@ -808,7 +827,7 @@
       "handle": "lucky-cat-special-edition-bubble-blue-avara",
       "productType": "Lucky Cat",
       "sku": "360064",
-      "description": "Die Lucky Cat Avara ist deine Einladung, alles ein bisschen leichter zu nehmen. Ihr Farbton Bubble Blue ist an die Miss Pompadour Trendfarbe 2026 „Blau mit Seifenblasen“ angelehnt – ein Blau, das im Licht schimmert wie Seifenblasen und sofort nach freiem Durchatmen aussieht.\n\nAuf Kommode, Sideboard oder Schreibtisch wirkt Avara wie ein kleiner Reminder: Du musst nicht alles schwer machen. Manchmal reicht ein Schritt zurück, ein tiefer Atemzug, ein sanfter Blick auf deine To-do-Liste.\n\nAvara stellt sich dir so vor:\n\n💙 Ich bin Avara. Ich mache es dir leicht.\n\nHallo, ich stehe für Leichtigkeit. Mein Blau ist an die Trendfarbe 2026 von Miss Pompadour angelehnt – „Blau mit Seifenblasen“. Es schimmert wie Luftblasen im Licht und erinnert daran, frei zu atmen und Gedanken schweben zu lassen.\n\nIch winke für Gelassenheit, einen klaren Kopf – und für das Gefühl, dass alles leichter wird, wenn du es sanft angehst.\n\nDu kannst Avara:\n\nneben deine Miss-Pompadour-Farbproben oder -Wandfarbe stellen\n\nals kleines Ritual auf deinem Schreibtisch nutzen – hinsehen, atmen, entspannen\n\nverschenken an Menschen, die sich mehr Leichtigkeit wünschen\n\nBesonders schön wirkt sie in Kombination mit anderen Lucky Cats – als eigener Charakter in deiner Interior-Geschichte.",
+      "description": "The Lucky Cat Avara is your daily reminder that life doesn’t always have to feel heavy. Her Bubble Blue tone is inspired by Miss Pompadour’s Trend Color 2026 “Blue with Soap Bubbles” – a shimmering blue that looks like bubbles catching the light and invites you to breathe.\n\nOn a sideboard, desk or shelf, Avara feels like a quiet voice saying: “Take it easy. One thing at a time.” Just a glance can be enough to soften your day a little.\n\nAvara introduces herself like this:\n\n💙 I am Avara. I make things feel light.\n\nI stand for lightness. My blue is inspired by Miss Pompadour’s Trend Color 2026 – “Blue with Soap Bubbles.” It shimmers like bubbles in the light, a reminder to breathe and let ideas float.\nI wave for calm, a clear mind—and for the sense that everything gets easier when you go gently.\n\nYou can:\n\nstyle Avara next to your Miss Pompadour paint samples or freshly painted wall\n\nplace her on your desk as a small “take a breath” ritual\n\ngift her to someone who needs more ease and softness in their everyday life\n\nShe also pairs beautifully with other Lucky Cats – as her own character in your home story.",
       "image": {
         "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360064-dp-myn-lucky-cat-shiny-bubble-still-ww-72jpg-12035.jpg?v=1780047409",
         "width": 2048,
@@ -826,13 +845,69 @@
       "sku": "360110",
       "description": "Helga has arrived. And she is not just waving. She is rocking.\n\nOur famous Lucky Cat has dressed up for Wacken Open Air – in full Black Metal, of course. To celebrate the 35th anniversary of the legendary festival, we teamed up with W:O:A to turn our classic Lucky Cat into a heavy metal collector’s piece: Helga, the first cat that brings good luck while throwing the horns.\n\nOn her back, she proudly carries the W:O:A logo; on her waving arm, you’ll find the iconic Bullhead. And because this much metal deserves more than an ordinary box, Helga comes in a specially designed collab packaging.\n\nHer name? Helga, obviously. Anyone who has ever spent time on a german festival campsite knows why. And everyone else can simply shout it. Someone will answer.\n\nThe W:O:A lucky cat Helga is limited to 5,000 pieces and only available while stocks last.\n\nPlease note: This item is available for pre-order. Shipping will take place around the festival period or afterwards.",
       "image": {
-        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/MYNEKO-Wacken-Helga-Front-Pre-Sale.jpg?v=1782826669",
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/MYNEKO-Wacken-Helga-Front.jpg?v=1785927216",
         "width": 2048,
         "height": 2048,
         "alt": "Lucky Cat Helga - W:O:A Limited Edition"
       },
       "readMoreImages": [],
       "url": "https://donkey-products.com/en/products/winkekatze-helga-w-o-a-limited-edition"
+    },
+    {
+      "id": 12189783064840,
+      "title": "Lucky Cat Golden Helga",
+      "handle": "lucky-cat-golden-helga",
+      "productType": "Lucky Cat",
+      "sku": "360115",
+      "description": "Golden HELGA – a piece of Wacken to keep forever. 🤘\n\nSome festival memories belong on your battle jacket. Others deserve a place on your shelf.\n\nGolden HELGA is our collector’s piece celebrating the 35th anniversary of Wacken Open Air – created for collectors, metalheads and everyone for whom Wacken is much more than just another date in the festival calendar.\n\nOnly 50 pieces exist worldwide. Each Golden HELGA comes in a specially designed collector’s box featuring a golden HELGA silhouette and a gold sleeve in Wacken style. Inside, a hand-numbered and signed certificate of authenticity makes every set an individual piece of this exceptionally small edition. One HELGA pin and one HELGA patch are also included.\n\nAnd HELGA herself? Even in gold, she’s unmistakably metal. Instead of a classic waving paw, she throws the metal horns. The Wacken Bull appears on her arm, while the Wacken logo sits proudly on her back – just like on her black Limited Edition sister.\n\nThere’s just one important difference: this HELGA is even harder to get your hands on.\n\nOnly a few of the original 50 pieces remain. Once they’re gone, they’re gone. Golden HELGA was created exclusively for the 35th anniversary of Wacken Open Air and is only available during this anniversary year.\n\nA special piece of Wacken. Golden, hand-numbered and limited to just 50 pieces worldwide.\n\nIncluded:\n\nGolden HELGA Lucky Cat\n\nCollector’s box with golden sleeve\n\nHand-numbered & signed certificate of authenticity\n\n1 HELGA pin\n\n1 HELGA patch\n\nProduct details:",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/img8254-2jpg-12143.jpg?v=1787296167",
+        "width": 3024,
+        "height": 3024,
+        "alt": "Lucky Cat Golden Helga"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-golden-helga"
+    },
+    {
+      "id": 12348746236168,
+      "title": "Lucky Cat Cosmic Edition Uranus Shiny Teal",
+      "handle": "lucky-cat-cosmic-edition-uranus-shiny-teal",
+      "productType": "Lucky Cat",
+      "sku": "360015",
+      "description": "Die endlosen Weiten des Weltalls üben seit jeher eine gewaltige Faszination auf die Menschheit aus und niemand weiß genau, wie die mysteriösen Dynamiken des Universums funktionieren. Doch egal ob du an galaktische Kräfte glaubst oder nicht, eines ist auf jeden Fall sicher: Jeder Mensch kann eine extra Portion Glück gebrauchen!\n\nUnd genau hier kommen die Cosmic Cats ins Spiel! Jede Katze der Special Edition steht für einen bestimmten Planeten unseres Sonnensystems und führt mit ihrem unermüdlichen Winken das Glück für dich herbei. Nun ist auch der Planet Uranus mit von der Partie und wird von einer Winkekatze in einem glänzenden Blau-Grün verkörpert.\n\nDoch nicht nur die Katze selbst hat einen wahren Sammlercharakter! Auch die Verpackung macht so einiges her und dient als schickes Podest, um die Lucky Cat im Regal in das Zentrum der Aufmerksamkeit zu rücken. Schau doch mal bei den anderen Farben der Cosmic Cats vorbei – vielleicht schmückt ja irgendwann das gesamte Sonnensystem dein Zuhause. Ein intensives Grün mit einem Hauch Blau, das auf seiner glänzenden, spiegelnden Oberfläche lebendig und faszinierend wirkt. Bei direkter Sonneneinstrahlung hellt sich die Farbe etwas auf, bleibt jedoch tief und kräftig. Diese Winkekatze beeindruckt mit einer starken, immer wieder wechselnden Ausstrahlung, die sich je nach Licht und Umgebung zeigt.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/360015stillluckycatcosmiceditionshinyteal72png-8998.png?v=1791971570",
+        "width": 2049,
+        "height": 2048,
+        "alt": "Lucky Cat Cosmic Edition Uranus Shiny Teal"
+      },
+      "readMoreImages": [
+        {
+          "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/Lucky-Cat-Shiny-Teal-Uranus.jpg?v=1743148238",
+          "width": 480,
+          "height": 401,
+          "alt": "Lucky Cat Cosmic Edition Uranus Shiny Teal"
+        }
+      ],
+      "url": "https://donkey-products.com/en/products/lucky-cat-cosmic-edition-uranus-shiny-teal",
+      "previousIds": [9495084237064]
+    },
+    {
+      "id": 12423644086536,
+      "title": "Lucky Cat Shiny Solar Blind Box",
+      "handle": "lucky-cat-shiny-solar-blind-box",
+      "productType": "Lucky Cat",
+      "sku": "360100",
+      "description": "Six Shiny Cats. One box. Let’s get lucky.\n\nSome surprises simply shine a little brighter than others.\n\nInside every Lucky Cat Blind Box, one of six 5 cm Shiny Solar Lucky Cats is waiting to become part of your collection. Shiny Blue, Shiny Green, Shiny Red or Shiny Black? Or will you get lucky and pull one of the rarer cats in Shiny Silver – or even Shiny Gold?\n\nPull the tear strip. This is the moment.\n\nEach of the six Lucky Cats comes with her own character: Arula in Shiny Blue stands for connection, Oraya in Shiny Green for curiosity, Milora in Shiny Red for warmheartedness and Basira in Shiny Black for gentleness. Then there’s Nova in Shiny Silver, who stands for anticipation, and the rarest find of them all: Mahetia in Shiny Gold, who stands for justice.\n\nAlongside your Lucky Cat, every Blind Box includes a booklet introducing all six characters and a card telling the story of the cat you pulled.\n\nAnd these minis don’t just shine. A small solar panel on their back powers their waving paw when there’s enough light – no battery needed.\n\nOne box for the surprise. Six cats for the collection. And two rare finds that make every unboxing that little bit more exciting.\n\nPulled Shiny Silver? Nice. Shiny Gold? Jackpot.\n\nDistribution across the total quantity:\n\nShiny Blue – Arula – Connection: 1/5\n\nShiny Gren – Oraya – Curiosity: 1/5\n\nShiny Red – Milora – Warmheartedness: 1/5\n\nShiny Black – Basira – Gentleness: 1/5\n\nShiny Silver – Nova – Anticipation: 1/10\n\nShiny Gold – Mahetia – Justice: 1/19\n\nThe color inside an individual Blind Box cannot be selected.",
+      "image": {
+        "src": "https://cdn.shopify.com/s/files/1/0250/8541/1390/files/myneko-solar-packshot-01-wwjpg-12232.jpg?v=1793870292",
+        "width": 3000,
+        "height": 3000,
+        "alt": "Lucky Cat Shiny Solar Blind Box"
+      },
+      "readMoreImages": [],
+      "url": "https://donkey-products.com/en/products/lucky-cat-shiny-solar-blind-box"
     }
   ]
 }

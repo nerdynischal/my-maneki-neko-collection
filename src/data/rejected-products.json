@@ -1,82 +1,5 @@
 [
   {
-    "id": 4464726999102,
-    "title": "MANEKI NEKO Keyring Grey",
-    "productType": "Schlüsselanhänger | Key Chain",
-    "handle": "lucky-cat-keyring-grey",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 9569797439752,
-    "title": "Lucky Candle Light Green",
-    "productType": "",
-    "handle": "lucky-candle-light-green",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 9569797308680,
-    "title": "Lucky Candle Yellow",
-    "productType": "Kerze",
-    "handle": "lucky-candle-yellow",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 10442072523016,
-    "title": "Lucky Cat Money Box",
-    "productType": "Spardose | Money Box",
-    "handle": "lucky-cat-money-box",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 6550365044798,
-    "title": "MANEKI NEKO Lucky Mug | Deep Yellow",
-    "productType": "Glückstasse | Lucky Mug",
-    "handle": "maneki-neko-lucky-mug-deep-yellow",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 9569797603592,
-    "title": "Lucky Candle Peach",
-    "productType": "",
-    "handle": "lucky-candle-peach",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 4464924426302,
-    "title": "MANEKI NEKO Bottle Pink",
-    "productType": "Trinkflasche | Bottle",
-    "handle": "maneki-neko-trinkflasche-glasflasche-rosa",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 4464830775358,
-    "title": "MANEKI NEKO Keyring Purple",
-    "productType": "Schlüsselanhänger | Key Chain",
-    "handle": "lucky-cat-keyring-purple",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 10570220863752,
-    "title": "Lucky Candle Lilac",
-    "productType": "",
-    "handle": "lucky-candle-lilac",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 4805361795134,
-    "title": "MANEKI NEKO Lucky Mug Dark Blue",
-    "productType": "Glückstasse | Lucky Mug",
-    "handle": "maneki-neko-lucky-mug-dark-blue",
-    "reason": "Non-figure product"
-  },
-  {
-    "id": 7430567428333,
-    "title": "Maneki Neko Lucky Globe Blue",
-    "productType": "Glitzerkugel | Snowglobe",
-    "handle": "maneki-neko-lucky-globe-winkekatze-blau",
-    "reason": "Non-figure product"
-  },
-  {
     "id": 11549593633032,
     "title": "Lucky Cat Mini Shiny Silver „Nova“",
     "productType": "Winkekatze",
@@ -112,6 +35,13 @@
     "reason": "Duplicate size variant"
   },
   {
+    "id": 9569797439752,
+    "title": "Lucky Candle Light Green",
+    "productType": "",
+    "handle": "lucky-candle-light-green",
+    "reason": "Non-figure product"
+  },
+  {
     "id": 8333884784904,
     "title": "Lucky Cat Mini Light Green",
     "productType": "Winkekatze | Maneki Neko",
@@ -119,10 +49,10 @@
     "reason": "Duplicate size variant"
   },
   {
-    "id": 8501275918600,
-    "title": "Lucky Cat Mini Vivid Green",
-    "productType": "Winkekatze | Maneki Neko",
-    "handle": "lucky-cat-mini-vivid-green",
+    "id": 12364318769416,
+    "title": "Lucky Cat Mini Shiny Green \"Oraya\"",
+    "productType": "Lucky Cat",
+    "handle": "lucky-cat-mini-shiny-green-oraya",
     "reason": "Duplicate size variant"
   },
   {
@@ -140,6 +70,13 @@
     "reason": "Duplicate size variant"
   },
   {
+    "id": 9569797308680,
+    "title": "Lucky Candle Yellow",
+    "productType": "Kerze",
+    "handle": "lucky-candle-yellow",
+    "reason": "Non-figure product"
+  },
+  {
     "id": 10487806656776,
     "title": "Lucky Cat Solar Yellow",
     "productType": "Lucky Cat Solar",
@@ -154,11 +91,39 @@
     "reason": "Duplicate size variant"
   },
   {
+    "id": 10442072523016,
+    "title": "Lucky Cat Money Box",
+    "productType": "Spardose | Money Box",
+    "handle": "lucky-cat-money-box",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 11549593239816,
+    "title": "Lucky Cat Mini Shiny Gold „Mahetia“",
+    "productType": "Winkekatze",
+    "handle": "lucky-cat-shiny-gold-mini-mahetia",
+    "reason": "Duplicate size variant"
+  },
+  {
     "id": 6556418801726,
     "title": "Lucky Cat Mini Deep Yellow",
     "productType": "Winkekatze | Maneki Neko",
     "handle": "lucky-cat-mini-deep-yellow",
     "reason": "Duplicate size variant"
+  },
+  {
+    "id": 6550365044798,
+    "title": "MANEKI NEKO Lucky Mug | Deep Yellow",
+    "productType": "Glückstasse | Lucky Mug",
+    "handle": "maneki-neko-lucky-mug-deep-yellow",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 9569797603592,
+    "title": "Lucky Candle Peach",
+    "productType": "",
+    "handle": "lucky-candle-peach",
+    "reason": "Non-figure product"
   },
   {
     "id": 7576480940269,
@@ -196,10 +161,24 @@
     "reason": "Duplicate size variant"
   },
   {
+    "id": 11240541913352,
+    "title": "Lucky Cat Solar Berry Red",
+    "productType": "Lucky Cat Solar",
+    "handle": "winkekatze-solar-berry-red",
+    "reason": "Duplicate size variant"
+  },
+  {
     "id": 10078696734984,
     "title": "Winkekatze Mini Berry Red",
     "productType": "Winkekatze | Maneki Neko",
     "handle": "winkekatze-mini-berry-red",
+    "reason": "Duplicate size variant"
+  },
+  {
+    "id": 12364318867720,
+    "title": "Lucky Cat Mini Shiny Red \"Milora\"",
+    "productType": "Lucky Cat",
+    "handle": "lucky-cat-mini-shiny-red-milora",
     "reason": "Duplicate size variant"
   },
   {
@@ -210,10 +189,10 @@
     "reason": "Duplicate size variant"
   },
   {
-    "id": 11240541913352,
-    "title": "Lucky Cat Solar Berry Red",
-    "productType": "Lucky Cat Solar",
-    "handle": "winkekatze-solar-berry-red",
+    "id": 12420827119880,
+    "title": "Winkekatze Mini Chocolate Brown \"Suya\"",
+    "productType": "Lucky Cat",
+    "handle": "lucky-cat-mini-chocolate-brown-suya",
     "reason": "Duplicate size variant"
   },
   {
@@ -238,6 +217,20 @@
     "reason": "Duplicate size variant"
   },
   {
+    "id": 4464830775358,
+    "title": "MANEKI NEKO Keyring Purple",
+    "productType": "Schlüsselanhänger | Key Chain",
+    "handle": "lucky-cat-keyring-purple",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 10570220863752,
+    "title": "Lucky Candle Lilac",
+    "productType": "",
+    "handle": "lucky-candle-lilac",
+    "reason": "Non-figure product"
+  },
+  {
     "id": 11240541716744,
     "title": "Lucky Cat Solar Lilac",
     "productType": "Lucky Cat Solar",
@@ -259,11 +252,32 @@
     "reason": "Duplicate size variant"
   },
   {
+    "id": 12420827152648,
+    "title": "Winkekatze Mini Blue \"Azumi\"",
+    "productType": "Lucky Cat",
+    "handle": "lucky-cat-mini-blue-azumi",
+    "reason": "Duplicate size variant"
+  },
+  {
     "id": 6556433711166,
     "title": "Lucky Cat Mini Dark Blue",
     "productType": "Winkekatze | Maneki Neko",
     "handle": "lucky-cat-mini-dark-blue",
     "reason": "Duplicate size variant"
+  },
+  {
+    "id": 4805361795134,
+    "title": "MANEKI NEKO Lucky Mug Dark Blue",
+    "productType": "Glückstasse | Lucky Mug",
+    "handle": "maneki-neko-lucky-mug-dark-blue",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 7430567428333,
+    "title": "Maneki Neko Lucky Globe Blue",
+    "productType": "Glitzerkugel | Snowglobe",
+    "handle": "maneki-neko-lucky-globe-winkekatze-blau",
+    "reason": "Non-figure product"
   },
   {
     "id": 10487808622856,
@@ -320,5 +334,33 @@
     "productType": "Lucky Cat",
     "handle": "lucky-cat-mini-bubble-blue-avara-1",
     "reason": "Duplicate size variant"
+  },
+  {
+    "id": 12171292475656,
+    "title": "Pin \"Lightning\"",
+    "productType": "Pin",
+    "handle": "pin-helga",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 12171395989768,
+    "title": "Pin \"Skull\"",
+    "productType": "Pin",
+    "handle": "pin-skull",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 12171396022536,
+    "title": "Patch \"Lightning\"",
+    "productType": "Patch",
+    "handle": "patch-helga",
+    "reason": "Non-figure product"
+  },
+  {
+    "id": 12171396055304,
+    "title": "Patch \"Skull\"",
+    "productType": "Patch",
+    "handle": "patch-skull",
+    "reason": "Non-figure product"
   }
 ]
